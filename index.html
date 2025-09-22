@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body{
+            background-color: bisque;
+        }
+        #inp{
+            background-color: lightpink;
+            width: 300px;
+            margin: 10px auto;
+            border-radius: 15px;
+        }
+        #msg{
+            background-color: #e385a9;
+            width: 300px;
+            margin: 10px auto;
+            border-radius: 15px;
+        }
+        h1{
+            font-family: fantasy;
+        }
+    </style>
+</head>
+<body>
+    <center>
+    <h1>Student Profile</h1>
+    <div id="inp">
+        <br>
+    <!-- inputs -->
+    <p>Name:</p>
+    <input type="text" id="name" placeholder="Name">
+
+    <p>Age:</p>
+    <input type="number" id="age" placeholder="Age">
+
+    <p>School:</p>
+    <input type="text" id="skewl" placeholder="School">
+
+    <br><br>
+
+    <!-- generate message -->
+    <button type="button" py-click="show">Generate Message</button>
+    <br><br>
+    </div>
+
+    <br><br>
+
+    <div id="msg"></div>
+    </center>
+
+    <!-- pyscript connection -->
+     <py-config>
+        [[fetch]]
+        files = ["main.py"]
+     </py-config>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
